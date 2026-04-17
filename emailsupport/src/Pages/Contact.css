@@ -1,0 +1,196 @@
+/* Overall Page Styles */
+.contact-page {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* ✅ Banner Section */
+.contact-banner {
+  background: linear-gradient(135deg, #0078d7, #005fa3);
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contact-banner h1 {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.contact-banner p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+
+
+/* ✅ Contact Details Section */
+.contact-details {
+  text-align: center;
+  background: #fff;
+  padding: 30px 20px;
+  margin: 30px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  max-width: 1000px;
+}
+
+.contact-details h2 {
+  color: #0078d7;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  font-size: 16px;
+}
+
+.details-grid div {
+  background: #f7f9fc;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* ✅ Contact Container */
+.contact-container {
+  padding: 50px 20px;
+  background: #f9f9f9;
+}
+
+.contact-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  justify-content: center;
+}
+
+/* ✅ Contact Form */
+.contact-form {
+  flex: 1 1 450px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form h2 {
+  margin-bottom: 20px;
+  color: #0078d7;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 8px;
+  display: block;
+  color: #333;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+textarea {
+  resize: none;
+}
+
+.submit-btn {
+  background: #0078d7;
+  color: #fff;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #005fa3;
+}
+
+/* ✅ Map Container */
+.map-container {
+  flex: 1 1 450px;
+  background: #fff;
+  padding: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  height: 600px;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.contact-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  justify-content: center;
+  align-items: stretch; /* ✅ Equal height for both form and map */
+}
+
+/* Contact Form */
+.contact-form {
+  flex: 1 1 450px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Google Map */
+.map-container {
+  flex: 1 1 450px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+}
+
+/* Make iframe take full height */
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+  .contact-wrapper {
+    flex-direction: column;
+  }
+
+  .contact-banner h1 {
+    font-size: 32px;
+  }
+}

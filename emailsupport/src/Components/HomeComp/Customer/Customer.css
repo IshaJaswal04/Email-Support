@@ -1,0 +1,105 @@
+.cs-section {
+  background: #cae0f8;
+  padding: 60px 30px;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.cs-heading h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.cs-heading p {
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.cs-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding-bottom: 10px;
+  border-bottom: 2px solid transparent;
+  color: #999;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.tab.active {
+  color: black;
+  border-color: #8000ff;
+}
+
+.cs-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.cs-left {
+  flex: 1 1 450px;
+}
+
+.cs-left h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.cs-left p {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+.cs-button {
+  padding: 10px 20px;
+  background: white;
+  border: 1px solid black;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cs-right {
+  flex: 1 1 450px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+}
+
+.cs-right img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cs-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cs-left,
+  .cs-right {
+    flex: 1 1 100%;
+  }
+
+  .cs-left {
+    text-align: center;
+  }
+}

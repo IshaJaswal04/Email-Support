@@ -1,0 +1,125 @@
+.ServicesHeroSection {
+  position: relative;
+  width: 100%;
+  min-height: 70vh;
+  background-image: url("../../../../../public/images/brett-jordan-LPZy4da9aRo-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.ServicesHeroSection > .hero-image-container,
+.ServicesHeroSection > .content {
+  z-index: 2;
+}
+
+.ServicesHeroSection::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(40, 40, 80, 0.5);
+  z-index: 1;
+}
+
+.ServicesHeroSection .content {
+  max-width: 800px;
+  margin: 0 !important;
+  padding: 0 !important;
+  z-index: 2;
+  color: white;
+}
+
+.ServicesHeroSection .brand {
+  font-size: 1rem;
+  letter-spacing: 2px;
+  font-weight: 500;
+  color: white;
+  display: block;
+}
+
+.ServicesHeroSection .title {
+  font-size: 3rem;
+  margin: 20px 0 10px;
+  line-height: 1.2;
+  color: white;
+}
+
+.ServicesHeroSection .subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: white;
+  font-weight: 400;
+}
+
+.ServicesHeroSection .actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ServicesHeroSection .btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.ServicesHeroSection .btn.primary {
+  background-color: #2557ee;
+  color: #ffffff;
+  font-size: 1.2rem;
+}
+
+.ServicesHeroSection .btn.primary:hover {
+  background-color: #00c0d6;
+}
+
+.ServicesHeroSection .btn.secondary {
+  background-color: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+.ServicesHeroSection .btn.secondary:hover {
+  background-color: #2557ee;
+}
+
+.hero-image-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+  z-index: 2;
+}
+
+.hero-image {
+  max-width: 420px;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+  object-fit: cover;
+}
+
+.tagline {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #ffd700;
+  margin: 16px 0 12px 0;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.12);
+} 

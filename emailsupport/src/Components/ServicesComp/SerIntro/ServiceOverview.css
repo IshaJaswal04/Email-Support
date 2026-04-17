@@ -1,0 +1,82 @@
+.service-overview {
+  background: linear-gradient(135deg, #e0e7ff 0%, #f9f9f9 100%);
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(44, 62, 80, 0.08);
+  margin: 2.5rem 0;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+.service-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.service-overview h2 {
+  color: #2c3e50;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+.service-subtitle {
+  display: block;
+  color: #5a6d8a;
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.5px;
+}
+
+.service-description {
+  color: #444;
+  margin-bottom: 2rem;
+  font-size: 1.15rem;
+  text-align: center;
+}
+
+.service-list-container {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(44, 62, 80, 0.06);
+  padding: 1.5rem 1rem;
+}
+
+.service-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.service-list li {
+  display: flex;
+  align-items: center;
+  font-size: 1.13rem;
+  color: #2c3e50;
+  font-weight: 500;
+  background: linear-gradient(90deg, #e0e7ff 0%, #fff 100%);
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+  box-shadow: 0 1px 4px rgba(44, 62, 80, 0.04);
+  cursor: pointer;
+}
+
+.service-list li:hover {
+  box-shadow: 0 4px 16px rgba(44, 62, 80, 0.12);
+  transform: translateY(-2px) scale(1.03);
+  background: linear-gradient(90deg, #c7d2fe 0%, #f1f5f9 100%);
+}
+
+.service-list li span[role="img"] {
+  font-size: 1.5rem;
+  margin-right: 0.8rem;
+  display: flex;
+  align-items: center;
+} 

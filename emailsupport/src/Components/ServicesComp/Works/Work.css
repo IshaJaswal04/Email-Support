@@ -1,0 +1,56 @@
+.work-section {
+  padding: 2rem 1rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  max-width: 900px;
+  margin: 2rem auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.work-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #2d3a4a;
+}
+
+.work-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.work-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+}
+
+.work-step-number {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  background: #007bff;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.work-step-content h3 {
+  margin: 0 0 0.5rem 0;
+  color: #007bff;
+}
+
+.work-step-content p {
+  margin: 0;
+  color: #444;
+  font-size: 1rem;
+}
