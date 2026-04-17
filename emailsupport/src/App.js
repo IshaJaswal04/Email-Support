@@ -1,11 +1,11 @@
 import React from 'react';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
-import Navbar from './Components/Navbar/Navbar';
-import Footer from './Components/Footer/Footer';
-import Home from './Pages/Home';
+import Navbar from './Components/Navbar/Navbar.js';
+import Footer from './Components/Footer/Footer.js';
+import Home from './Pages/Home.js';
 
-import Service from './Pages/Services'
-import Contact from './Pages/Contact'
+import Service from './Pages/Services.js';
+import Contact from './Pages/Contact.js';
 
 
 import './App.css';

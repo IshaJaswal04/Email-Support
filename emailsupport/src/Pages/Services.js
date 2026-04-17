@@ -1,10 +1,10 @@
 import React from 'react';
-import ServicesHeroSection from '../Components/ServicesComp/SerHero/SerHero/ServicesHeroSection';
-import ServiceOverview from '../Components/ServicesComp/SerIntro/ServiceOverview';
-import Work from '../Components/ServicesComp/Works/Work';
+import ServicesHeroSection from '../Components/ServicesComp/SerHero/SerHero/ServicesHeroSection.js';
+import ServiceOverview from '../Components/ServicesComp/SerIntro/ServiceOverview.js';
+import Work from '../Components/ServicesComp/Works/Work.js';
 
-import FAQ from '../Components/HomeComp/FAQ/FAQ';
-import Action from '../Components/ServicesComp/Action/Action'
+import FAQ from '../Components/HomeComp/FAQ/FAQ.js';
+import Action from '../Components/ServicesComp/Action/Action.js';
 
 function Service() {
   return (

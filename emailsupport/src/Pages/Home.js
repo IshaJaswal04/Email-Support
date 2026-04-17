@@ -1,10 +1,10 @@
 import React from 'react';
-import HeroSection from '../Components/HomeComp/HeroSection/HeroSection'
-import Support from '../Components/HomeComp/Support/Support';
-import Customer from '../Components/HomeComp/Customer/Customer';
+import HeroSection from '../Components/HomeComp/HeroSection/HeroSection.js';
+import Support from '../Components/HomeComp/Support/Support.js';
+import Customer from '../Components/HomeComp/Customer/Customer.js';
 
-import FAQ from '../Components/HomeComp/FAQ/FAQ'
-import Compliance from '../Components/HomeComp/Compliance/Compliance';
+import FAQ from '../Components/HomeComp/FAQ/FAQ.js'
+import Compliance from '../Components/HomeComp/Compliance/Compliance.js';
 function Home() {
   return (
     <div className="home-page">
